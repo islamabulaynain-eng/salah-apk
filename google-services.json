@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "221664769437",
+    "project_id": "prayer-tracker-d4533",
+    "storage_bucket": "prayer-tracker-d4533.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:221664769437:android:3a1858156715175e07ab74",
+        "android_client_info": {
+          "package_name": "com.family.salah"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKjRxXCxPvRu-ZAE3L8S8WIG-S7ILj_-U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

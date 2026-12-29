@@ -1,0 +1,7 @@
+{
+  "appId": "com.family.salah",
+  "appName": "صلاتي",
+  "webDir": "www",
+  "server": { "url": "https://islamabulaynain-eng.github.io/Prayer-Tracker/V2/" },
+  "plugins": { "PushNotifications": { "presentationOptions": ["badge", "sound", "alert"] } }
+}

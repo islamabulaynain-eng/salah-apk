@@ -18,6 +18,7 @@ jobs:
           cp google-services.json android/app/
       - name: App icon
         run: |
+          sudo apt-get update && sudo apt-get install -y imagemagick
           cd android/app/src/main/res
           rm -rf mipmap-anydpi-v26
           for d in mdpi:48 hdpi:72 xhdpi:96 xxhdpi:144 xxxhdpi:192; do
